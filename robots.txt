@@ -1,5 +1,5 @@
 # ANDROMEDA CONSULT - служебные файлы сайта
-# сборка 2026-11-30 10:48
+# сборка 2026-11-30 11:48
 User-agent: *
 Allow: /
 Disallow: /assets/private/
