@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:52:03Z",
+ "updated": "2026-12-05T18:32:02Z",
  "items": [
   {
    "source": "Корпорация МСП",
@@ -38,46 +38,46 @@
    "summary": "Всесезонный спа-курорт Miracleon в Анапе привлек 500 млн рублей льготного финансирования для строительства парка аттракционов."
   },
   {
-   "source": "Московский инновационный кластер",
-   "code": "i_moscow",
-   "tag": "Московский инновационный кластер",
-   "title": "В Москве идет прием заявок на грантовую поддержку пилотного тестирования технологий",
-   "url": "https://i.moscow/news/single/4d6443a4afca4f2aad35749f19284be6",
-   "date": "2026-11-23",
+   "source": "ФРИИ",
+   "code": "frii",
+   "tag": "ФРИИ",
+   "title": "Исследование: Как сохранить прибыль при масштабировании ИТ-компании?",
+   "url": "https://iidf.ru/media/articles/accelerator/issledovanie-kak-sokhranit-pribyl-pri-masshtabirovanii-it-kompanii/",
+   "date": "2026-06-05",
    "summary": ""
   },
   {
-   "source": "Московский инновационный кластер",
-   "code": "i_moscow",
-   "tag": "Московский инновационный кластер",
-   "title": "Московский инновационный кластер открыл набор на бесплатную программу по работе с господдержкой для бизнеса",
-   "url": "https://i.moscow/news/single/1f7560b23ff34111b1646b3b1e8524b2",
-   "date": "2026-11-16",
+   "source": "ФРИИ",
+   "code": "frii",
+   "tag": "ФРИИ",
+   "title": "Конференция «Архитектура роста 2026»",
+   "url": "https://iidf.ru/media/articles/trends/arkhitektura-rosta-2026/",
+   "date": "2026-03-26",
    "summary": ""
   },
   {
-   "source": "Московский инновационный кластер",
-   "code": "i_moscow",
-   "tag": "Московский инновационный кластер",
-   "title": "Участник МИК завершил летные испытания космического спутника",
-   "url": "https://i.moscow/news/single/0959add489b04aca824af60c0c80e724",
-   "date": "2026-11-13",
+   "source": "ФРИИ",
+   "code": "frii",
+   "tag": "ФРИИ",
+   "title": "Кирилл Варламов в интервью РБК: на венчурном рынке сейчас «отскок дохлой кошки»",
+   "url": "https://iidf.ru/media/articles/fond/varlamov-intervyu-rbk/",
+   "date": "2025-10-01",
    "summary": ""
   },
   {
-   "source": "Московский инновационный кластер",
-   "code": "i_moscow",
-   "tag": "Московский инновационный кластер",
-   "title": "В Москве открылся прием заявок на грант для бизнеса на покупку оборудования",
-   "url": "https://i.moscow/news/single/f81eb174eea94a6baf0098b222fb86d9",
-   "date": "2026-11-11",
+   "source": "ФРИИ",
+   "code": "frii",
+   "tag": "ФРИИ",
+   "title": "Инвестиции и акселератор — ФРИИ запускает новый набор IT-команд",
+   "url": "https://iidf.ru/media/articles/fond/investitsii-i-akselerator-frii-zapuskaet-novyy-nabor-it-komand/",
+   "date": "2025-03-11",
    "summary": ""
   }
  ],
  "status": {
-  "frii": "нет ответа: timed out",
+  "frii": "ок, публикаций 15",
   "moscow_vc": "ок, публикаций 0",
-  "i_moscow": "ок, публикаций 4",
+  "i_moscow": "нет ответа: timed out",
   "corpmsp": "ок, публикаций 20"
  }
 }
